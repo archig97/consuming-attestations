@@ -1,0 +1,127 @@
+{
+  "unique_predicate_types": [
+    "int",
+    "https://slsa.dev/provenance/v1",
+    "https://spdx.dev/Document",
+    "https://slsa.dev/provenance/v0.2",
+    "{\"type\": \"string\"}",
+    "{\"description\": \"`https://slsa.dev/provenance/v0.1` for SlsaProvenance.\", \"type\": \"string\"}",
+    "{\"description\": \"URI identifying the type of the Predicate.\", \"type\": \"string\"}",
+    "verb",
+    "http://github.com/carabiner-dev/snappy/specs/org.yaml",
+    "https://cosign.sigstore.dev/attestation/vuln/v1",
+    "https://model_signing/Digests/v0.1",
+    "https://cyclonedx.org/bom",
+    "https://github.com/npm/attestation/tree/main/specs/publish/v0.1",
+    "float"
+  ],
+  "details": {
+    "int": {
+      "count": 62,
+      "examples": [
+        "fitnr/get-tiger/data.json",
+        "fitnr/get-tiger/data.json",
+        "fitnr/get-tiger/data.json",
+        "fitnr/get-tiger/data.json",
+        "fitnr/get-tiger/data.json"
+      ]
+    },
+    "https://slsa.dev/provenance/v1": {
+      "count": 7,
+      "examples": [
+        "slsa-framework/github-actions-buildtypes/workflow/v1/example.json",
+        "WhizUs/slsa-meetup/artifacts-metadata.json",
+        "avishayh/test-attest/examples/provenence-payload-v1.json",
+        "chuangw6/demos/cdf/provenance_1_0.json",
+        "convertigo/c8oprj-lib-verdaccio/verdaccio_storage/nopt/package.json"
+      ]
+    },
+    "https://spdx.dev/Document": {
+      "count": 1,
+      "examples": [
+        "docker/buildkit-syft-scanner/examples/golang/checks/sbom.spdx.json"
+      ]
+    },
+    "https://slsa.dev/provenance/v0.2": {
+      "count": 13,
+      "examples": [
+        "mchmarny/s3cme/sample/provenance.json",
+        "guacsec/guac-data/docs/slsa/kube-slsa-v1.24.6.json",
+        "bendory/tekton-on-gcp/examples/build_occurrence.json",
+        "pxp928/tekton-webinar/payload.json",
+        "lcarva/seedwing-evaluation/input/bad.json"
+      ]
+    },
+    "{\"type\": \"string\"}": {
+      "count": 2,
+      "examples": [
+        "pulumi/pulumi-google-native/discovery/containeranalysis_v1.json",
+        "brendanhay/gogol/configs/models/ondemandscanning/v1beta1/ondemandscanning-api.json"
+      ]
+    },
+    "{\"description\": \"`https://slsa.dev/provenance/v0.1` for SlsaProvenance.\", \"type\": \"string\"}": {
+      "count": 2,
+      "examples": [
+        "pulumi/pulumi-google-native/discovery/containeranalysis_v1.json",
+        "brendanhay/gogol/configs/models/ondemandscanning/v1beta1/ondemandscanning-api.json"
+      ]
+    },
+    "{\"description\": \"URI identifying the type of the Predicate.\", \"type\": \"string\"}": {
+      "count": 2,
+      "examples": [
+        "pulumi/pulumi-google-native/discovery/containeranalysis_v1.json",
+        "brendanhay/gogol/configs/models/ondemandscanning/v1beta1/ondemandscanning-api.json"
+      ]
+    },
+    "verb": {
+      "count": 2,
+      "examples": [
+        "BBN-E/LearnIt/inputs/extractors_legacy/has_actor.json",
+        "BBN-E/LearnIt/inputs/extractors_legacy/has_actor.json"
+      ]
+    },
+    "http://github.com/carabiner-dev/snappy/specs/org.yaml": {
+      "count": 1,
+      "examples": [
+        "carabiner-dev/examples/baseline/carabiner.org.intoto.json"
+      ]
+    },
+    "https://cosign.sigstore.dev/attestation/vuln/v1": {
+      "count": 1,
+      "examples": [
+        "OpenRefactory-Inc/attestations/idna/3.2/2024-03-22/attestation.json"
+      ]
+    },
+    "https://model_signing/Digests/v0.1": {
+      "count": 1,
+      "examples": [
+        "achamayou/scitt-for-phi/model-manifest.json"
+      ]
+    },
+    "https://cyclonedx.org/bom": {
+      "count": 1,
+      "examples": [
+        "nais/api/data/sbom/sbom.json"
+      ]
+    },
+    "https://github.com/npm/attestation/tree/main/specs/publish/v0.1": {
+      "count": 1,
+      "examples": [
+        "yali-gotllib/zobra-slsa/attestations.json"
+      ]
+    },
+    "float": {
+      "count": 2,
+      "examples": [
+        "gabrielaldana87/Mezcal/server/db/censusKeys.json",
+        "gabrielaldana87/Mezcal/server/db/censusKeys.json"
+      ]
+    }
+  },
+  "statistics": {
+    "total_files_processed": 24,
+    "total_files_searched": 30,
+    "errors": 0,
+    "unique_types": 14
+  }
+}

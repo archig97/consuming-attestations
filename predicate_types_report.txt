@@ -1,0 +1,225 @@
+================================================================================
+PREDICATE TYPES ANALYSIS REPORT
+================================================================================
+
+SUMMARY STATISTICS
+--------------------------------------------------------------------------------
+Total files searched:        500
+Files successfully processed: 429
+Errors encountered:          2
+Unique predicate types:      28
+Excluded types:              10
+Excluded files:              496
+
+EXCLUDED TYPES
+--------------------------------------------------------------------------------
+The following types were filtered out:
+  • CONTAINS
+  • fips-for
+  • fips-in
+  • float
+  • int
+  • number
+  • string
+  • verb
+  • {"description": "PredicateType defines which predicate type to verify. Matches cosign\nverify-attestation options.", "type": "string"}
+  • {"description": "URI identifying the type of the Predicate.", "type": "string"}
+  • {"id": 2, "type": "string"}
+  • {"id": 3, "type": "string"}
+  • {"type": "string"}
+
+PREDICATE TYPES BREAKDOWN
+================================================================================
+
+1. https://cosign.sigstore.dev/attestation/vuln/v1
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 281 file(s)
+   Examples:
+      1. OpenRefactory-Inc/attestations/idna/3.2/2024-03-22/attestation.json
+      2. OpenRefactory-Inc/attestations/pyyaml/6.0b1/2024-03-22/attestation.json
+      3. OpenRefactory-Inc/attestations/wheel/0.41.0/2024-03-22/attestation.json
+
+2. https://slsa.dev/provenance/v1
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 165 file(s)
+   Examples:
+      1. slsa-framework/github-actions-buildtypes/workflow/v1/example.json
+      2. WhizUs/slsa-meetup/artifacts-metadata.json
+      3. avishayh/test-attest/examples/provenence-payload-v1.json
+
+3. https://slsa.dev/provenance/v0.2
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 96 file(s)
+   Examples:
+      1. mchmarny/s3cme/sample/provenance.json
+      2. guacsec/guac-data/docs/slsa/kube-slsa-v1.24.6.json
+      3. bendory/tekton-on-gcp/examples/build_occurrence.json
+
+4. PREDICATE_QUEST_FINISH
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 20 file(s)
+   Examples:
+      1. snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json
+      2. snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json
+      3. snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json
+
+5. {"description": "`https://slsa.dev/provenance/v0.1` for SlsaProvenance.", "type": "string"}
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 12 file(s)
+   Examples:
+      1. pulumi/pulumi-google-native/discovery/containeranalysis_v1.json
+      2. brendanhay/gogol/configs/models/ondemandscanning/v1beta1/ondemandscanning-api.json
+      3. viveklak/pulumi-google-hybrid/discovery/ondemandscanning_v1.json
+
+6. {"description": "URI identifying the type of the Predicate.", "type": "string"}
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 11 file(s)
+   Examples:
+      1. pulumi/pulumi-google-native/discovery/containeranalysis_v1.json
+      2. brendanhay/gogol/configs/models/ondemandscanning/v1beta1/ondemandscanning-api.json
+      3. a2425rdl/metaQuen/discovery/containeranalysis-v1.json
+
+7. {"description": "PredicateType defines which predicate type to verify. Matches cosign\nverify-attestation options.", "type": "string"}
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 5 file(s)
+   Examples:
+      1. datreeio/CRDs-catalog/pkg.crossplane.io/imageconfig_v1beta1.json
+      2. mozilla/mozcloud/crdSchemas/pkg.crossplane.io/imageconfig_v1beta1.json
+      3. TheTote/crds-catalog/pkg.crossplane.io/imageconfig_v1beta1.json
+
+8. {"const": "https://slsa.dev/provenance/v0.2"}
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 3 file(s)
+   Examples:
+      1. conforma/cli/pkg/schema/slsa_provenance_v0.2.json
+      2. ascerra/cli-mirror/pkg/schema/slsa_provenance_v0.2.json
+      3. ascerra/test-plugin-ec/pkg/schema/slsa_provenance_v0.2.json
+
+9. {"const": "https://slsa.dev/provenance/v1", "type": "string"}
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 3 file(s)
+   Examples:
+      1. gitlabhq/gitlabhq/app/validators/json_schemas/slsa/in_toto_v1/provenance_v1.json
+      2. peng-hui/testpj/app/validators/json_schemas/slsa/in_toto_v1/provenance_v1.json
+      3. jacksonkasi1/gitlab/app/validators/json_schemas/slsa/in_toto_v1/provenance_v1.json
+
+10. PREDICATE_CURRENT_AVATAR
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 3 file(s)
+   Examples:
+      1. snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json
+      2. snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json
+      3. snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json
+
+11. https://slsa.dev/provenance/v0.1
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 2 file(s)
+   Examples:
+      1. puerco/lab/slsa/provenance2.json
+      2. hi-artem/provenance-generator-buildkite-plugin/examples/provenance.json
+
+12. {"description": "\"https://slsa.dev/provenance/v0.1\" for SlsaProvenance.", "type": "string"}
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 2 file(s)
+   Examples:
+      1. googleapis/google-api-go-client/containeranalysis/v1alpha1/containeranalysis-api.json
+      2. pulumi/pulumi-google-native/discovery/containeranalysis_v1alpha1.json
+
+13. slsa-lite@v1
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 2 file(s)
+   Examples:
+      1. RomainPeter/xeno-mathematics-engine/out/hermetic/r-9d82a637/provenance.json
+      2. RomainPeter/discovery-engine-2cat/out/hermetic/r-9d82a637/provenance.json
+
+14. in-toto
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 2 file(s)
+   Examples:
+      1. jfrog/documentation/.gitbook/assets/verification_result.json
+      2. jfrog/documentation/.gitbook/assets/verification_result.json
+
+15. https://spdx.dev/Document
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. docker/buildkit-syft-scanner/examples/golang/checks/sbom.spdx.json
+
+16. http://github.com/carabiner-dev/snappy/specs/org.yaml
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. carabiner-dev/examples/baseline/carabiner.org.intoto.json
+
+17. https://model_signing/Digests/v0.1
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. achamayou/scitt-for-phi/model-manifest.json
+
+18. https://cyclonedx.org/bom
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. nais/api/data/sbom/sbom.json
+
+19. https://github.com/npm/attestation/tree/main/specs/publish/v0.1
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. yali-gotllib/zobra-slsa/attestations.json
+
+20. https://github.com/your-org/your-repo/attestation/merge-metadata/v1
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. akhil8521/test-akhil/predicate/merge-metadta/v1/v1.json
+
+21. https://in-toto.io/attestation/link/v0.3
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. supply-chain-tools/go-sandbox/cmd/gitrelease/example.tag.link.json
+
+22. https://trivy.dev/report
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. puerco/lab/attestations/trivy.json
+
+23. https://in-toto.io/attestation/scai/attribute-report/v0.2
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. in-toto/scai-demos/examples/secure-boot/metadata/secure-boot.scai.json
+
+24. https://github.com/your-org/your-repo/attestation/sca-scc/v1
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. akhil8521/test-akhil/predicate/sca-scc/v1/v1.json
+
+25. application/vnd.in-toto+json
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. jfrog/documentation/.gitbook/assets/verification_result.json
+
+26. vulnerability-scan
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. jfrog/documentation/.gitbook/assets/verification_result.json
+
+27. https://besecure.github.com/predicatetype/v1
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. Be-Secure/besecure-assessment-datastore/fastjson/1.2.24/fastjson-1.2.24-osar.json.predicate.json
+
+28. CONTAINS
+   ────────────────────────────────────────────────────────────────────────────
+   Found in: 1 file(s)
+   Examples:
+      1. dynatrace-ace/ace-box-ext-hot-logs-in-context/roles/my-use-case/files/monaco/global/Microblog.json
+

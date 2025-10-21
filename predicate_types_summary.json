@@ -1,0 +1,339 @@
+{
+  "unique_predicate_types": [
+    "int",
+    "https://slsa.dev/provenance/v1",
+    "https://spdx.dev/Document",
+    "https://slsa.dev/provenance/v0.2",
+    "{\"type\": \"string\"}",
+    "{\"description\": \"`https://slsa.dev/provenance/v0.1` for SlsaProvenance.\", \"type\": \"string\"}",
+    "{\"description\": \"URI identifying the type of the Predicate.\", \"type\": \"string\"}",
+    "verb",
+    "http://github.com/carabiner-dev/snappy/specs/org.yaml",
+    "https://cosign.sigstore.dev/attestation/vuln/v1",
+    "https://model_signing/Digests/v0.1",
+    "https://cyclonedx.org/bom",
+    "https://github.com/npm/attestation/tree/main/specs/publish/v0.1",
+    "float",
+    "https://github.com/your-org/your-repo/attestation/merge-metadata/v1",
+    "{\"const\": \"https://slsa.dev/provenance/v0.2\"}",
+    "https://in-toto.io/attestation/link/v0.3",
+    "https://slsa.dev/provenance/v0.1",
+    "https://trivy.dev/report",
+    "{\"id\": 3, \"type\": \"string\"}",
+    "{\"const\": \"https://slsa.dev/provenance/v1\", \"type\": \"string\"}",
+    "{\"description\": \"\\\"https://slsa.dev/provenance/v0.1\\\" for SlsaProvenance.\", \"type\": \"string\"}",
+    "{\"description\": \"PredicateType defines which predicate type to verify. Matches cosign\\nverify-attestation options.\", \"type\": \"string\"}",
+    "{\"id\": 2, \"type\": \"string\"}",
+    "fips-for",
+    "fips-in",
+    "string",
+    "https://in-toto.io/attestation/scai/attribute-report/v0.2",
+    "slsa-lite@v1",
+    "https://github.com/your-org/your-repo/attestation/sca-scc/v1",
+    "number",
+    "in-toto",
+    "application/vnd.in-toto+json",
+    "vulnerability-scan",
+    "https://besecure.github.com/predicatetype/v1",
+    "PREDICATE_QUEST_FINISH",
+    "PREDICATE_CURRENT_AVATAR",
+    "CONTAINS"
+  ],
+  "details": {
+    "int": {
+      "count": 423,
+      "examples": [
+        "fitnr/get-tiger/data.json",
+        "fitnr/get-tiger/data.json",
+        "fitnr/get-tiger/data.json",
+        "fitnr/get-tiger/data.json",
+        "fitnr/get-tiger/data.json"
+      ]
+    },
+    "https://slsa.dev/provenance/v1": {
+      "count": 165,
+      "examples": [
+        "slsa-framework/github-actions-buildtypes/workflow/v1/example.json",
+        "WhizUs/slsa-meetup/artifacts-metadata.json",
+        "avishayh/test-attest/examples/provenence-payload-v1.json",
+        "chuangw6/demos/cdf/provenance_1_0.json",
+        "convertigo/c8oprj-lib-verdaccio/verdaccio_storage/nopt/package.json"
+      ]
+    },
+    "https://spdx.dev/Document": {
+      "count": 1,
+      "examples": [
+        "docker/buildkit-syft-scanner/examples/golang/checks/sbom.spdx.json"
+      ]
+    },
+    "https://slsa.dev/provenance/v0.2": {
+      "count": 96,
+      "examples": [
+        "mchmarny/s3cme/sample/provenance.json",
+        "guacsec/guac-data/docs/slsa/kube-slsa-v1.24.6.json",
+        "bendory/tekton-on-gcp/examples/build_occurrence.json",
+        "pxp928/tekton-webinar/payload.json",
+        "lcarva/seedwing-evaluation/input/bad.json"
+      ]
+    },
+    "{\"type\": \"string\"}": {
+      "count": 11,
+      "examples": [
+        "pulumi/pulumi-google-native/discovery/containeranalysis_v1.json",
+        "brendanhay/gogol/configs/models/ondemandscanning/v1beta1/ondemandscanning-api.json",
+        "a2425rdl/metaQuen/discovery/containeranalysis-v1.json",
+        "anilbhagat/azurescaler/pkg/mod/google.golang.org/api@v0.153.0/containeranalysis/v1/containeranalysis-api.json",
+        "a2425rdl/a2425rdl/discovery/containeranalysis-v1.json"
+      ]
+    },
+    "{\"description\": \"`https://slsa.dev/provenance/v0.1` for SlsaProvenance.\", \"type\": \"string\"}": {
+      "count": 12,
+      "examples": [
+        "pulumi/pulumi-google-native/discovery/containeranalysis_v1.json",
+        "brendanhay/gogol/configs/models/ondemandscanning/v1beta1/ondemandscanning-api.json",
+        "viveklak/pulumi-google-hybrid/discovery/ondemandscanning_v1.json",
+        "a2425rdl/metaQuen/discovery/containeranalysis-v1.json",
+        "anilbhagat/azurescaler/pkg/mod/google.golang.org/api@v0.153.0/containeranalysis/v1/containeranalysis-api.json"
+      ]
+    },
+    "{\"description\": \"URI identifying the type of the Predicate.\", \"type\": \"string\"}": {
+      "count": 11,
+      "examples": [
+        "pulumi/pulumi-google-native/discovery/containeranalysis_v1.json",
+        "brendanhay/gogol/configs/models/ondemandscanning/v1beta1/ondemandscanning-api.json",
+        "a2425rdl/metaQuen/discovery/containeranalysis-v1.json",
+        "anilbhagat/azurescaler/pkg/mod/google.golang.org/api@v0.153.0/containeranalysis/v1/containeranalysis-api.json",
+        "a2425rdl/a2425rdl/discovery/containeranalysis-v1.json"
+      ]
+    },
+    "verb": {
+      "count": 14,
+      "examples": [
+        "BBN-E/LearnIt/inputs/extractors_legacy/has_actor.json",
+        "BBN-E/LearnIt/inputs/extractors_legacy/has_actor.json",
+        "BBN-E/Hume/resource/domains/WM/learnit/unary_event.legacy/has_location.json",
+        "BBN-E/Hume/resource/domains/WM/learnit/unary_event.legacy/has_location.json",
+        "BBN-E/Hume/resource/domains/WM/learnit/unary_event.legacy/has_location.json"
+      ]
+    },
+    "http://github.com/carabiner-dev/snappy/specs/org.yaml": {
+      "count": 1,
+      "examples": [
+        "carabiner-dev/examples/baseline/carabiner.org.intoto.json"
+      ]
+    },
+    "https://cosign.sigstore.dev/attestation/vuln/v1": {
+      "count": 281,
+      "examples": [
+        "OpenRefactory-Inc/attestations/idna/3.2/2024-03-22/attestation.json",
+        "OpenRefactory-Inc/attestations/pyyaml/6.0b1/2024-03-22/attestation.json",
+        "OpenRefactory-Inc/attestations/wheel/0.41.0/2024-03-22/attestation.json",
+        "OpenRefactory-Inc/attestations/setuptools/69.0.0/2024-03-22/attestation.json",
+        "OpenRefactory-Inc/attestations/importlib-metadata/7.0.1/2024-03-23/attestation.json"
+      ]
+    },
+    "https://model_signing/Digests/v0.1": {
+      "count": 1,
+      "examples": [
+        "achamayou/scitt-for-phi/model-manifest.json"
+      ]
+    },
+    "https://cyclonedx.org/bom": {
+      "count": 1,
+      "examples": [
+        "nais/api/data/sbom/sbom.json"
+      ]
+    },
+    "https://github.com/npm/attestation/tree/main/specs/publish/v0.1": {
+      "count": 1,
+      "examples": [
+        "yali-gotllib/zobra-slsa/attestations.json"
+      ]
+    },
+    "float": {
+      "count": 2,
+      "examples": [
+        "gabrielaldana87/Mezcal/server/db/censusKeys.json",
+        "gabrielaldana87/Mezcal/server/db/censusKeys.json"
+      ]
+    },
+    "https://github.com/your-org/your-repo/attestation/merge-metadata/v1": {
+      "count": 1,
+      "examples": [
+        "akhil8521/test-akhil/predicate/merge-metadta/v1/v1.json"
+      ]
+    },
+    "{\"const\": \"https://slsa.dev/provenance/v0.2\"}": {
+      "count": 3,
+      "examples": [
+        "conforma/cli/pkg/schema/slsa_provenance_v0.2.json",
+        "ascerra/cli-mirror/pkg/schema/slsa_provenance_v0.2.json",
+        "ascerra/test-plugin-ec/pkg/schema/slsa_provenance_v0.2.json"
+      ]
+    },
+    "https://in-toto.io/attestation/link/v0.3": {
+      "count": 1,
+      "examples": [
+        "supply-chain-tools/go-sandbox/cmd/gitrelease/example.tag.link.json"
+      ]
+    },
+    "https://slsa.dev/provenance/v0.1": {
+      "count": 2,
+      "examples": [
+        "puerco/lab/slsa/provenance2.json",
+        "hi-artem/provenance-generator-buildkite-plugin/examples/provenance.json"
+      ]
+    },
+    "https://trivy.dev/report": {
+      "count": 1,
+      "examples": [
+        "puerco/lab/attestations/trivy.json"
+      ]
+    },
+    "{\"id\": 3, \"type\": \"string\"}": {
+      "count": 3,
+      "examples": [
+        "bcoe/google-cloud-node/packages/grafeas/protos/protos.json",
+        "googleapis/google-cloud-node/packages/google-devtools-containeranalysis/protos/protos.json",
+        "googleapis/google-cloud-node/packages/google-devtools-containeranalysis/protos/protos.json"
+      ]
+    },
+    "{\"const\": \"https://slsa.dev/provenance/v1\", \"type\": \"string\"}": {
+      "count": 3,
+      "examples": [
+        "gitlabhq/gitlabhq/app/validators/json_schemas/slsa/in_toto_v1/provenance_v1.json",
+        "peng-hui/testpj/app/validators/json_schemas/slsa/in_toto_v1/provenance_v1.json",
+        "jacksonkasi1/gitlab/app/validators/json_schemas/slsa/in_toto_v1/provenance_v1.json"
+      ]
+    },
+    "{\"description\": \"\\\"https://slsa.dev/provenance/v0.1\\\" for SlsaProvenance.\", \"type\": \"string\"}": {
+      "count": 2,
+      "examples": [
+        "googleapis/google-api-go-client/containeranalysis/v1alpha1/containeranalysis-api.json",
+        "pulumi/pulumi-google-native/discovery/containeranalysis_v1alpha1.json"
+      ]
+    },
+    "{\"description\": \"PredicateType defines which predicate type to verify. Matches cosign\\nverify-attestation options.\", \"type\": \"string\"}": {
+      "count": 5,
+      "examples": [
+        "datreeio/CRDs-catalog/pkg.crossplane.io/imageconfig_v1beta1.json",
+        "mozilla/mozcloud/crdSchemas/pkg.crossplane.io/imageconfig_v1beta1.json",
+        "TheTote/crds-catalog/pkg.crossplane.io/imageconfig_v1beta1.json",
+        "mozilla/mozcloud/crdSchemas/master-standalone/pkg.crossplane.io-stable-imageconfig_v1beta1.json",
+        "atropos112/crd-schemas/pkg.crossplane.io/imageconfig_v1beta1.json"
+      ]
+    },
+    "{\"id\": 2, \"type\": \"string\"}": {
+      "count": 1,
+      "examples": [
+        "googleapis/google-cloud-node/packages/google-devtools-containeranalysis/protos/protos.json"
+      ]
+    },
+    "fips-for": {
+      "count": 1,
+      "examples": [
+        "jtleider/censusdata/censusdata/variables/acsse_2016_variables.json"
+      ]
+    },
+    "fips-in": {
+      "count": 1,
+      "examples": [
+        "jtleider/censusdata/censusdata/variables/acsse_2016_variables.json"
+      ]
+    },
+    "string": {
+      "count": 22,
+      "examples": [
+        "jtleider/censusdata/censusdata/variables/acsse_2016_variables.json",
+        "jtleider/censusdata/censusdata/variables/acsse_2016_variables.json",
+        "jtleider/censusdata/censusdata/variables/acsse_2016_variables.json",
+        "jtleider/censusdata/censusdata/variables/acsse_2016_variables.json",
+        "kieranmakes/cardiff-smart-city-deployed/setup/src/main/resources/demo/rules/smartcity/StationCrowded.json"
+      ]
+    },
+    "https://in-toto.io/attestation/scai/attribute-report/v0.2": {
+      "count": 1,
+      "examples": [
+        "in-toto/scai-demos/examples/secure-boot/metadata/secure-boot.scai.json"
+      ]
+    },
+    "slsa-lite@v1": {
+      "count": 2,
+      "examples": [
+        "RomainPeter/xeno-mathematics-engine/out/hermetic/r-9d82a637/provenance.json",
+        "RomainPeter/discovery-engine-2cat/out/hermetic/r-9d82a637/provenance.json"
+      ]
+    },
+    "https://github.com/your-org/your-repo/attestation/sca-scc/v1": {
+      "count": 1,
+      "examples": [
+        "akhil8521/test-akhil/predicate/sca-scc/v1/v1.json"
+      ]
+    },
+    "number": {
+      "count": 18,
+      "examples": [
+        "kieranmakes/cardiff-smart-city-deployed/setup/src/main/resources/demo/rules/smartcity/StationCrowded.json",
+        "kieranmakes/cardiff-smart-city-deployed/setup/src/main/resources/demo/rules/smartcity/StationCrowded.json",
+        "kieranmakes/cardiff-smart-city-deployed/setup/src/main/resources/demo/rules/smartcity/StationCrowded.json",
+        "MinhHuan254/openremote/setup/src/demo/resources/demo/rules/smartcity/StationCrowded.json",
+        "MinhHuan254/openremote/setup/src/demo/resources/demo/rules/smartcity/StationCrowded.json"
+      ]
+    },
+    "in-toto": {
+      "count": 2,
+      "examples": [
+        "jfrog/documentation/.gitbook/assets/verification_result.json",
+        "jfrog/documentation/.gitbook/assets/verification_result.json"
+      ]
+    },
+    "application/vnd.in-toto+json": {
+      "count": 1,
+      "examples": [
+        "jfrog/documentation/.gitbook/assets/verification_result.json"
+      ]
+    },
+    "vulnerability-scan": {
+      "count": 1,
+      "examples": [
+        "jfrog/documentation/.gitbook/assets/verification_result.json"
+      ]
+    },
+    "https://besecure.github.com/predicatetype/v1": {
+      "count": 1,
+      "examples": [
+        "Be-Secure/besecure-assessment-datastore/fastjson/1.2.24/fastjson-1.2.24-osar.json.predicate.json"
+      ]
+    },
+    "PREDICATE_QUEST_FINISH": {
+      "count": 20,
+      "examples": [
+        "snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json",
+        "snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json",
+        "snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json",
+        "snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json",
+        "snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json"
+      ]
+    },
+    "PREDICATE_CURRENT_AVATAR": {
+      "count": 3,
+      "examples": [
+        "snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json",
+        "snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json",
+        "snoobi-seggs/nahida_seggs/resources/ExcelBinOutput/GlobalWatcherConfigData.json"
+      ]
+    },
+    "CONTAINS": {
+      "count": 1,
+      "examples": [
+        "dynatrace-ace/ace-box-ext-hot-logs-in-context/roles/my-use-case/files/monaco/global/Microblog.json"
+      ]
+    }
+  },
+  "statistics": {
+    "total_files_processed": 429,
+    "total_files_searched": 500,
+    "errors": 2,
+    "unique_types": 38
+  }
+}
